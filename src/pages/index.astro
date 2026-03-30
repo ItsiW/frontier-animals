@@ -1,0 +1,916 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Frontier Animals — End Factory Farming">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <canvas id="shrimp-viz" class="shrimp-canvas"></canvas>
+    <div class="hero-content">
+      <h1>Solving factory farming as we go through the intelligence explosion</h1>
+      <p class="hero-tagline">
+        We cannot have AI systems that allow <strong class="hero-accent">moral atrocities</strong>
+      </p>
+    </div>
+    <div class="hero-pillars">
+      <a href="#pillar-moral" class="hero-pillar">
+        <span class="hero-pillar-num">01</span>
+        <span class="hero-pillar-name">Moral Progress</span>
+        <span class="hero-pillar-sub">Good values in AI and human systems</span>
+        <ul class="hero-pillar-list">
+          <li>Steer AI values</li>
+          <li>Dislodge deep state animal ag</li>
+          <li>Build political coalitions</li>
+        </ul>
+      </a>
+      <a href="#pillar-tech" class="hero-pillar">
+        <span class="hero-pillar-num">02</span>
+        <span class="hero-pillar-name">Technological Progress</span>
+        <span class="hero-pillar-sub">The critical path to lab-grown meat</span>
+        <ul class="hero-pillar-list">
+          <li>Autonomous labs for AI scientists</li>
+          <li>Remove legislative barriers for lab-grown meat</li>
+          <li>Get governments to support food security</li>
+        </ul>
+      </a>
+      <a href="#pillar-replace" class="hero-pillar">
+        <span class="hero-pillar-num">03</span>
+        <span class="hero-pillar-name">Take over Animal Ag</span>
+        <span class="hero-pillar-sub">They are slow and will not keep up</span>
+        <ul class="hero-pillar-list">
+          <li>Out-compete by adopting tech</li>
+          <li>Buy critical supply chain nodes</li>
+          <li>Develop humane technologies</li>
+        </ul>
+      </a>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section class="pillars" id="pillars">
+    <div class="section-header">
+      <div class="section-tag">PORTFOLIO</div>
+      <h2>Three vectors.<br />One objective.</h2>
+      <p class="section-desc">We attack factory farming on every front simultaneously. Each pillar reinforces the others. Together, they make the system collapse inevitable.</p>
+    </div>
+
+    <div class="pillar-grid">
+      <!-- Pillar 1: Moral Progress -->
+      <div class="pillar-card" id="pillar-moral">
+        <div class="pillar-number">01</div>
+        <div class="pillar-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="16" cy="16" r="4" fill="currentColor"/>
+            <line x1="16" y1="2" x2="16" y2="8" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="16" y1="24" x2="16" y2="30" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="2" y1="16" x2="8" y2="16" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="24" y1="16" x2="30" y2="16" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Moral Progress</h3>
+        <p class="pillar-tagline">Rewrite the code that runs civilization.</p>
+        <p class="pillar-desc">
+          Every frontier AI model carries implicit values about who matters. We ensure animal welfare
+          is embedded in AI constitutions, model personalities, and the minds of the people building these systems.
+        </p>
+        <ul class="pillar-items">
+          <li>Animal welfare benchmarks for every frontier model</li>
+          <li>Constitutional language adopted by major labs</li>
+          <li>Federalist Society model: place people in alignment roles at every lab</li>
+          <li>aw/acc media — podcast, content, events in SF</li>
+          <li>Right-wing, libertarian, and religious coalition building</li>
+          <li>Data-driven persuasion infrastructure at scale</li>
+        </ul>
+      </div>
+
+      <!-- Pillar 2: Technological Progress -->
+      <div class="pillar-card" id="pillar-tech">
+        <div class="pillar-number">02</div>
+        <div class="pillar-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M4 28L16 4L28 28H4Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <line x1="10" y1="20" x2="22" y2="20" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="12" y1="24" x2="20" y2="24" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Technological Progress</h3>
+        <p class="pillar-tagline">Engineer the replacement.</p>
+        <p class="pillar-desc">
+          Alternative proteins, cultivated meat, gene editing for suffering reduction.
+          We treat the end of factory farming as a solvable engineering problem — and we build the
+          DARPA-for-food that solves it.
+        </p>
+        <ul class="pillar-items">
+          <li>AI-accelerated alternative protein R&D</li>
+          <li>Bioreactor infrastructure ready for AI-powered biology breakthroughs</li>
+          <li>Gene editing for suffering reduction in farmed animals</li>
+          <li>Pro-innovation policy: reverse cultivated meat bans</li>
+          <li>Defense and government contracts for alt protein</li>
+          <li>China and Asia alternative protein strategy</li>
+        </ul>
+      </div>
+
+      <!-- Pillar 3: Replacing the System -->
+      <div class="pillar-card" id="pillar-replace">
+        <div class="pillar-number">03</div>
+        <div class="pillar-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="4" y="4" width="24" height="24" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <line x1="4" y1="16" x2="28" y2="16" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="16" y1="4" x2="16" y2="28" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="10" cy="10" r="2" fill="currentColor"/>
+            <circle cx="22" cy="22" r="2" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3>Replace the System</h3>
+        <p class="pillar-tagline">Buy it. Outcompete it. Shut it down.</p>
+        <p class="pillar-desc">
+          AI and robotics will collapse the cost of building and operating complex physical systems.
+          The incumbents — slow, concentrated, locked into legacy infrastructure — will be the last to adapt.
+          We build the companies that take their place.
+        </p>
+        <ul class="pillar-items">
+          <li>AI-native operations that outcompete incumbents on cost and welfare simultaneously</li>
+          <li>Acquire critical supply chain chokepoints: hatcheries, genetics, processing</li>
+          <li>Break integrator leverage over contract growers with modular, on-farm technology</li>
+          <li>Shareholder activism in major meat and fast food companies</li>
+          <li>Purpose-built facilities: individualized AI veterinary care, zero-transport, optimized environments</li>
+          <li>As costs fall, the welfare premium shrinks to nothing — higher welfare becomes the default</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- THESIS -->
+  <section class="thesis" id="thesis">
+    <div class="section-header">
+      <div class="section-tag">THESIS</div>
+      <h2>Why now. Why us.</h2>
+    </div>
+    <div class="thesis-grid">
+      <div class="thesis-block">
+        <h4>The convergence</h4>
+        <p>
+          Two forces are converging: the largest flood of aligned, effective animal welfare capital in history
+          (Anthropic IPO, OpenAI Foundation, vegan decamillionaires), and transformational AI arriving within years.
+          The infrastructure to deploy this capital must exist <em>before</em> the money arrives, or it will be
+          absorbed by incrementalist channels by default.
+        </p>
+      </div>
+      <div class="thesis-block">
+        <h4>The failure mode</h4>
+        <p>
+          The animal welfare movement is not prepared. Long AI timelines, leftist epistemic baggage,
+          and incrementalist capture mean hundreds of millions in aligned capital will flow into corporate
+          reform campaigns and research programs that do not address the speed of transformation ahead.
+          By the time they adjust, the window will have closed.
+        </p>
+      </div>
+      <div class="thesis-block">
+        <h4>The opportunity</h4>
+        <p>
+          No one has written the billion-dollar spending plan. No coordinating body exists.
+          There is almost no concrete ask from the animal welfare community to the AI labs.
+          We are building the Project 2025 for animals — the detailed, sequenced, costed
+          grand strategy that turns latent sympathy into coordinated action.
+        </p>
+      </div>
+      <div class="thesis-block">
+        <h4>The endgame</h4>
+        <p>
+          Once alternative proteins are cheaper than factory farming, persuasion becomes trivial —
+          you're no longer asking people to sacrifice. Combine that with AI-driven messaging,
+          supply chain control, and embedded values in every AI system, and factory farming
+          doesn't just decline. It collapses.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFRASTRUCTURE -->
+  <section class="infrastructure" id="infrastructure">
+    <div class="section-header">
+      <div class="section-tag">INFRASTRUCTURE</div>
+      <h2>The machine behind the mission.</h2>
+      <p class="section-desc">The three pillars are what we build. This is how we build it.</p>
+    </div>
+    <div class="infra-grid">
+      <div class="infra-card">
+        <div class="infra-icon">$</div>
+        <h4>Capital Coordination</h4>
+        <p>Specialized meta-fundraising to identify and cultivate 5,000+ vegan decamillionaires. Tax-optimized deployment plans. Infrastructure to absorb the Anthropic IPO and every liquidity event on the horizon.</p>
+      </div>
+      <div class="infra-card">
+        <div class="infra-icon">&gt;_</div>
+        <h4>Talent Pipeline</h4>
+        <p>MATS for Animals — an accelerator creating exponential talent growth. Pipelines for retiring AI lab employees transitioning into animal welfare leadership. Senior operators poached from tech.</p>
+      </div>
+      <div class="infra-card">
+        <div class="infra-icon">#</div>
+        <h4>The SF Node</h4>
+        <p>San Francisco as the animal welfare capital of the world. HQ near the labs. Ten people at every Anthropic happy hour. AI people hosting animal welfare events. The cultural center of gravity.</p>
+      </div>
+      <div class="infra-card">
+        <div class="infra-icon">{}</div>
+        <h4>Grand Strategy</h4>
+        <p>The billion-dollar spending plan. A detailed, sequenced implementation roadmap with specific organizations, dollar amounts, and timelines. Personnel database. Single coordinating body that major orgs buy into.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="cta-content">
+      <h2>Animals will win.</h2>
+      <p>The question is whether we build the infrastructure in time.</p>
+      <a href="mailto:hello@frontieranimals.org" class="btn-primary">Get involved</a>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  /* HERO */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5rem 2rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 60px 60px;
+    opacity: 0.3;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, black 20%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, black 20%, transparent 100%);
+    pointer-events: none;
+  }
+
+  .shrimp-canvas {
+    position: absolute;
+    right: -5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 55%;
+    height: 80%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.7;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-accent {
+    color: var(--accent);
+    font-weight: 800;
+  }
+
+  .hero-warn {
+    color: #ff6b6b;
+    font-weight: 800;
+  }
+
+  .hero-tagline {
+    font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--text);
+    margin-bottom: 1.5rem;
+    max-width: 640px;
+  }
+
+  .hero-desc {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    max-width: 640px;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.75rem 2rem;
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.2s;
+    letter-spacing: 0.01em;
+  }
+
+  .btn-primary:hover {
+    background: #00ffb3;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 20px var(--accent-dim);
+  }
+
+  .hero-pillars {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding-top: 3rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .hero-pillar {
+    text-decoration: none;
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: rgba(22, 22, 26, 0.5);
+    transition: all 0.25s;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .hero-pillar:hover {
+    border-color: var(--accent);
+    background: rgba(0, 229, 160, 0.04);
+    transform: translateY(-2px);
+  }
+
+  .hero-pillar:nth-child(2):hover { border-color: var(--accent-2); background: rgba(0, 180, 216, 0.04); }
+  .hero-pillar:nth-child(3):hover { border-color: var(--accent-3); background: rgba(124, 58, 237, 0.04); }
+
+  .hero-pillar-num {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+  }
+
+  .hero-pillar-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.02em;
+  }
+
+  .hero-pillar-sub {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--accent);
+  }
+
+  .hero-pillar:nth-child(2) .hero-pillar-sub { color: var(--accent-2); }
+  .hero-pillar:nth-child(3) .hero-pillar-sub { color: var(--accent-3); }
+
+  .hero-pillar-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-top: 0.5rem;
+  }
+
+  .hero-pillar-list li {
+    font-size: 0.8rem;
+    color: var(--text);
+    padding-left: 0.9rem;
+    position: relative;
+  }
+
+  .hero-pillar-list li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--text-muted);
+    font-size: 0.7rem;
+  }
+
+  /* SECTIONS */
+  .section-header {
+    max-width: 1200px;
+    margin: 0 auto 4rem;
+    padding: 0 2rem;
+  }
+
+  .section-tag {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+
+  .section-header h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+
+  .section-desc {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    line-height: 1.6;
+  }
+
+  /* PILLARS */
+  .pillars {
+    padding: 8rem 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .pillar-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .pillar-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    transition: all 0.3s;
+    position: relative;
+  }
+
+  .pillar-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 40px rgba(0, 229, 160, 0.06);
+  }
+
+  .pillar-card:nth-child(1):hover { border-color: var(--accent); }
+  .pillar-card:nth-child(2):hover { border-color: var(--accent-2); }
+  .pillar-card:nth-child(3):hover { border-color: var(--accent-3); }
+
+  .pillar-number {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+  }
+
+  .pillar-icon {
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+  }
+
+  .pillar-card:nth-child(2) .pillar-icon { color: var(--accent-2); }
+  .pillar-card:nth-child(3) .pillar-icon { color: var(--accent-3); }
+
+  .pillar-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+  }
+
+  .pillar-tagline {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+
+  .pillar-card:nth-child(2) .pillar-tagline { color: var(--accent-2); }
+  .pillar-card:nth-child(3) .pillar-tagline { color: var(--accent-3); }
+
+  .pillar-desc {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+
+  .pillar-items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .pillar-items li {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    padding-left: 1.25rem;
+    position: relative;
+    line-height: 1.5;
+  }
+
+  .pillar-items li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.55rem;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .pillar-card:nth-child(2) .pillar-items li::before { background: var(--accent-2); }
+  .pillar-card:nth-child(3) .pillar-items li::before { background: var(--accent-3); }
+
+  /* THESIS */
+  .thesis {
+    padding: 8rem 0;
+    border-top: 1px solid var(--border);
+    background: var(--bg-elevated);
+  }
+
+  .thesis-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .thesis-block {
+    padding: 2rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--bg);
+  }
+
+  .thesis-block h4 {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    text-transform: lowercase;
+  }
+
+  .thesis-block p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .thesis-block em {
+    color: var(--text);
+    font-style: italic;
+  }
+
+  /* INFRASTRUCTURE */
+  .infrastructure {
+    padding: 8rem 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .infra-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  .infra-card {
+    padding: 2rem 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--bg-card);
+    transition: border-color 0.2s;
+  }
+
+  .infra-card:hover {
+    border-color: var(--text-muted);
+  }
+
+  .infra-icon {
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+
+  .infra-card h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.01em;
+  }
+
+  .infra-card p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* CTA */
+  .cta {
+    padding: 8rem 2rem;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    background: var(--bg-elevated);
+  }
+
+  .cta-content h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin-bottom: 1rem;
+  }
+
+  .cta-content p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .pillar-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    .infra-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .hero-pillars {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .thesis-grid {
+      grid-template-columns: 1fr;
+    }
+    .infra-grid {
+      grid-template-columns: 1fr;
+    }
+    .hero-actions {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>
+
+<script>
+  const canvas = document.getElementById('shrimp-viz') as HTMLCanvasElement;
+  const ctx = canvas.getContext('2d')!;
+
+  function resize() {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = rect.width * dpr;
+    canvas.height = rect.height * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', () => { resize(); });
+
+  // Define shrimp shape as a parametric curve
+  // Body is a curved arc, with legs, antennae, and tail fan
+  interface Point { x: number; y: number; }
+
+  function shrimpBody(t: number): Point {
+    // Main body curve - a C-shaped arc
+    const angle = Math.PI * 0.3 + t * Math.PI * 1.2;
+    const r = 120 + Math.sin(t * Math.PI) * 30;
+    return {
+      x: Math.cos(angle) * r,
+      y: Math.sin(angle) * r - 20
+    };
+  }
+
+  function generateShrimpPoints(): Point[] {
+    const points: Point[] = [];
+    const w = canvas.getBoundingClientRect().width;
+    const h = canvas.getBoundingClientRect().height;
+    const cx = w * 0.5;
+    const cy = h * 0.5;
+    const scale = Math.min(w, h) / 350;
+
+    // Body segments (the main curved body)
+    for (let i = 0; i <= 60; i++) {
+      const t = i / 60;
+      const base = shrimpBody(t);
+      // Add width to the body
+      const bodyWidth = 18 * Math.sin(t * Math.PI) * (1 - t * 0.3);
+      const angle = Math.PI * 0.3 + t * Math.PI * 1.2;
+      const nx = -Math.sin(angle);
+      const ny = Math.cos(angle);
+
+      // Points along both edges of the body
+      for (let side = -1; side <= 1; side += 0.5) {
+        points.push({
+          x: cx + (base.x + nx * bodyWidth * side) * scale + (Math.random() - 0.5) * 4,
+          y: cy + (base.y + ny * bodyWidth * side) * scale + (Math.random() - 0.5) * 4
+        });
+      }
+    }
+
+    // Segment lines (the ridged exoskeleton look)
+    for (let i = 0; i < 12; i++) {
+      const t = 0.1 + (i / 12) * 0.75;
+      const base = shrimpBody(t);
+      const bodyWidth = 18 * Math.sin(t * Math.PI) * (1 - t * 0.3);
+      const angle = Math.PI * 0.3 + t * Math.PI * 1.2;
+      const nx = -Math.sin(angle);
+      const ny = Math.cos(angle);
+      for (let j = 0; j < 5; j++) {
+        const s = (j / 4) * 2 - 1;
+        points.push({
+          x: cx + (base.x + nx * bodyWidth * s) * scale + (Math.random() - 0.5) * 2,
+          y: cy + (base.y + ny * bodyWidth * s) * scale + (Math.random() - 0.5) * 2
+        });
+      }
+    }
+
+    // Legs (swimming legs / pleopods underneath the curve)
+    for (let i = 0; i < 8; i++) {
+      const t = 0.15 + (i / 8) * 0.55;
+      const base = shrimpBody(t);
+      const angle = Math.PI * 0.3 + t * Math.PI * 1.2;
+      const nx = -Math.sin(angle);
+      const ny = Math.cos(angle);
+      const legLen = 25 + Math.random() * 15;
+      // Legs point roughly downward/inward from the curve
+      for (let j = 0; j < 6; j++) {
+        const lt = j / 5;
+        points.push({
+          x: cx + (base.x + nx * (20 + legLen * lt)) * scale + (Math.random() - 0.5) * 3,
+          y: cy + (base.y + ny * (20 + legLen * lt)) * scale + (Math.random() - 0.5) * 3
+        });
+      }
+    }
+
+    // Antennae (long sweeping curves from the head)
+    const head = shrimpBody(0);
+    for (let a = 0; a < 2; a++) {
+      const spreadAngle = -0.4 + a * 0.35;
+      for (let i = 0; i < 20; i++) {
+        const t = i / 19;
+        const len = t * 140;
+        points.push({
+          x: cx + (head.x - len * Math.cos(spreadAngle + t * 0.3)) * scale + (Math.random() - 0.5) * (2 + t * 6),
+          y: cy + (head.y - len * Math.sin(spreadAngle + t * 0.15) - t * 30) * scale + (Math.random() - 0.5) * (2 + t * 6)
+        });
+      }
+    }
+
+    // Tail fan
+    const tail = shrimpBody(1);
+    for (let fan = 0; fan < 5; fan++) {
+      const fanAngle = Math.PI * 1.5 + (fan - 2) * 0.25;
+      for (let i = 0; i < 8; i++) {
+        const t = i / 7;
+        const len = t * 35;
+        points.push({
+          x: cx + (tail.x + Math.cos(fanAngle) * len) * scale + (Math.random() - 0.5) * 3,
+          y: cy + (tail.y + Math.sin(fanAngle) * len) * scale + (Math.random() - 0.5) * 3
+        });
+      }
+    }
+
+    // Rostrum (pointy head spike)
+    for (let i = 0; i < 10; i++) {
+      const t = i / 9;
+      points.push({
+        x: cx + (head.x - t * 50 - 10) * scale + (Math.random() - 0.5) * 2,
+        y: cy + (head.y - t * 20 - 15) * scale + (Math.random() - 0.5) * 2
+      });
+    }
+
+    // Scatter some data-point-like dots around the body for the "graph" feel
+    for (let i = 0; i < 40; i++) {
+      const t = Math.random();
+      const base = shrimpBody(t);
+      const bodyWidth = 18 * Math.sin(t * Math.PI) * (1 - t * 0.3);
+      points.push({
+        x: cx + (base.x + (Math.random() - 0.5) * bodyWidth * 3) * scale,
+        y: cy + (base.y + (Math.random() - 0.5) * bodyWidth * 3) * scale
+      });
+    }
+
+    return points;
+  }
+
+  let points = generateShrimpPoints();
+  let time = 0;
+
+  function draw() {
+    const w = canvas.getBoundingClientRect().width;
+    const h = canvas.getBoundingClientRect().height;
+    ctx.clearRect(0, 0, w, h);
+
+    time += 0.003;
+
+    // Draw connections
+    const connectionDist = 35;
+    ctx.lineWidth = 0.5;
+
+    for (let i = 0; i < points.length; i++) {
+      for (let j = i + 1; j < points.length; j++) {
+        const dx = points[i].x - points[j].x;
+        const dy = points[i].y - points[j].y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < connectionDist) {
+          const alpha = (1 - dist / connectionDist) * 0.3;
+          ctx.strokeStyle = `rgba(0, 229, 160, ${alpha})`;
+          ctx.beginPath();
+          ctx.moveTo(points[i].x, points[i].y);
+          ctx.lineTo(points[j].x, points[j].y);
+          ctx.stroke();
+        }
+      }
+    }
+
+    // Draw points
+    for (let i = 0; i < points.length; i++) {
+      const p = points[i];
+      // Gentle floating motion
+      const ox = Math.sin(time * 2 + i * 0.1) * 1.5;
+      const oy = Math.cos(time * 1.5 + i * 0.15) * 1.5;
+
+      const size = 1 + Math.sin(time + i * 0.3) * 0.5;
+      const alpha = 0.4 + Math.sin(time * 2 + i * 0.2) * 0.2;
+
+      ctx.fillStyle = `rgba(0, 229, 160, ${alpha})`;
+      ctx.beginPath();
+      ctx.arc(p.x + ox, p.y + oy, size, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Draw a few "measurement" lines for the scientific look
+    ctx.strokeStyle = 'rgba(0, 229, 160, 0.08)';
+    ctx.lineWidth = 1;
+    ctx.setLineDash([4, 8]);
+
+    // Horizontal reference line
+    ctx.beginPath();
+    ctx.moveTo(w * 0.1, h * 0.5);
+    ctx.lineTo(w * 0.9, h * 0.5);
+    ctx.stroke();
+
+    // Vertical reference line
+    ctx.beginPath();
+    ctx.moveTo(w * 0.5, h * 0.1);
+    ctx.lineTo(w * 0.5, h * 0.9);
+    ctx.stroke();
+
+    ctx.setLineDash([]);
+
+    // Axis labels (small, scientific)
+    ctx.font = '9px JetBrains Mono, monospace';
+    ctx.fillStyle = 'rgba(0, 229, 160, 0.15)';
+    ctx.fillText('morphometric axis I', w * 0.1, h * 0.5 - 6);
+    ctx.save();
+    ctx.translate(w * 0.5 + 12, h * 0.15);
+    ctx.rotate(Math.PI / 2);
+    ctx.fillText('morphometric axis II', 0, 0);
+    ctx.restore();
+
+    // Small coordinate ticks
+    ctx.fillStyle = 'rgba(0, 229, 160, 0.1)';
+    for (let i = 0; i < 10; i++) {
+      const tx = w * 0.1 + (w * 0.8 / 10) * i;
+      ctx.fillRect(tx, h * 0.5 - 2, 1, 4);
+      const ty = h * 0.1 + (h * 0.8 / 10) * i;
+      ctx.fillRect(w * 0.5 - 2, ty, 4, 1);
+    }
+
+    requestAnimationFrame(draw);
+  }
+
+  draw();
+
+  window.addEventListener('resize', () => {
+    points = generateShrimpPoints();
+  });
+</script>
